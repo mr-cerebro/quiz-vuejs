@@ -1,13 +1,20 @@
 <script>
+import QuizItem from "./QuizItem.vue";
+
 export default {
-    data() {
-        return {
-            message: 'Hello, world!'
-        }
-    },
-}
+  name: "Quiz",
+  components: {
+    QuizItem,
+  },
+};
 </script>
 
 <template>
-    {{ message }}
+  <div id="quiz"></div>
 </template>
+
+<style>
+#quiz {
+  counter-reset: quiz-item;
+}
+</style>

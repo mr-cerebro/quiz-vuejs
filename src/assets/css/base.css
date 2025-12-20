@@ -11,3 +11,7 @@
   -moz-osx-font-smothing: grayscale;
   -webkit-text-size-adjust: 100%;
 }
+
+body {
+  background-color: #0f172a;
+}
